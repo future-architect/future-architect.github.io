@@ -1,0 +1,89 @@
+---
+title: "Qiita Advent Calendar 2026 に参加します"
+date: 2026/11/30 00:00:00
+postid: a
+tags:
+  - アドベントカレンダー
+  - Qiita
+categories:
+  - Culture
+thumbnail: /images/2026/20261130a/thumbnail.jpg
+author: 真野隼記
+lede: "2026年もフューチャーはQiita Advent Calendarに参加します。2015年から数えて12年目です。執筆時点のカレンダーの登録状況と、Qiitaで開催する理由を紹介します。"
+---
+<img src="/images/2026/20261130a/top.jpg" alt="" width="1920" height="1440">
+
+## はじめに
+
+TIG真野です。
+
+2026年もフューチャーはQiita Advent Calendarに参加します。2015年から数えて **12年目** です🎉。
+
+- [フューチャー Advent Calendar 2026](https://qiita.com/advent-calendar/2026/future)
+
+## アドベントカレンダーとは
+
+アドベントカレンダーは、12月1日から25日まで1日1本ずつ記事を公開していくイベントです。
+
+もとは、クリスマス・イブまでの日数を数えるために、日付の窓を毎日1つずつ開けていくカレンダーのことです。窓の中にはお菓子が入っているものもあり、クリスマスまでのカウントダウンを楽しめます。
+
+技術系では2000年の Perl Advent Calendar が始まりとされ、日本でも2010年前後に Perl コミュニティから各言語へ広がりました。Qiitaでは毎年、企業やコミュニティ、技術テーマごとに多くのカレンダーが立ち上がります。フューチャーのカレンダーには社員が日付を選んで登録し、当日に記事を公開します。
+
+- [@IT: 2011年の技術系Advent Calendarが各所ではじまる](https://atmarkit.itmedia.co.jp/ait/articles/1111/30/news133.html)
+- [Qiita: アドベントカレンダーの歴史](https://qiita.com/MxShun/items/5676a25a2ad130c40612)
+
+## テーマについて
+
+フューチャーの社員が1記事ずつ投稿します。IT技術であること以外はフリーテーマです。フューチャーの業務で得た知見がメインとなることを想定していますが、プライベートでの自己研鑽や研究内容も投稿されます。
+
+2026年はAI系のネタが増えそうだなと思います。
+
+## 2026年のカレンダー
+
+執筆時点（11月30日）の登録状況です。
+
+{% link_preview https://qiita.com/advent-calendar/2026/future %}
+
+- 12/1 [ma91n](https://qiita.com/ma91n): 長くて読まれないガイドラインを読みやすくするチャレンジ
+- 12/2 [kaedemalu](https://qiita.com/kaedemalu): 性能テスト系もしくは監視系書きます
+- 12/3 [fireowl11](https://qiita.com/fireowl11): 初心にかえってscaffold
+- 12/4 [yakasak](https://qiita.com/yakasak): 「合意形成ガイドライン」の舞台裏　「綱引き」と「玉入れ」
+- 12/5 [statatasan](https://qiita.com/statatasan): ついに業務で使えそうなGemini Enterpriseのワークフロー機能
+- 12/6 [yossyi0323](https://qiita.com/yossyi0323): 小ネタかもですが何か書きます
+- 12/7 [tanai3_r](https://qiita.com/tanai3_r): 準備中
+- 12/8 [Ran350](https://qiita.com/Ran350): Even G2スマートグラスで、外出先から自宅のClaude Codeと会話する
+- 12/9 [oda251](https://qiita.com/oda251): skillsを含むdotfilesについて書こうと思います
+- 12/10 [hichika](https://qiita.com/hichika): 何か書きます
+- 12/11 空き
+- 12/12 空き
+- 12/13 空き
+- 12/14 [pHaya72](https://qiita.com/pHaya72): 何か書きます
+- 12/15 空き
+- 12/16 空き
+- 12/17 空き
+- 12/18 空き
+- 12/19 空き
+- 12/20 [utibori-jp](https://qiita.com/utibori-jp): 基盤系のことを書こうと思ってます
+- 12/21 [mamemame1224](https://qiita.com/mamemame1224): なにか書きます
+- 12/22 [yy_at_here](https://qiita.com/yy_at_here): 何か書きます
+- 12/23 [rhumie](https://qiita.com/rhumie): 何か書く
+- 12/24 [shibukawa](https://qiita.com/shibukawa): LLM推論エンジン作る
+- 12/25 [wsysuper](https://qiita.com/wsysuper): メリー・クリスマスで入れる
+
+25日のうち13日が埋まっています。性能テストや監視、scaffold、Gemini Enterpriseのワークフロー機能、LLM推論エンジンの自作など、すでにテーマを宣言している人もいます。一方で「何か書きます」の人も多く、何が出てくるかは当日のお楽しみです。
+
+## なぜ "Qiita" さんのアドベントカレンダーなのか？
+
+フューチャー技術ブログができる前は、 [Qiita Organization](https://qiita.com/organizations/future) がフューチャーの唯一存在する、公式ブログ的な扱いだったため、その時の感謝を込めて、アドベントカレンダーだけは引き続き、Qiitaさんのイベントに参加するようにしています。あと、感情的に私がQiitaさんのことが好きだからです。
+
+運用的な裏話をすると、アドベントカレンダーだけは土日祝も公開が続くため、執筆が遅れたメンバーの人が任意のタイミングで公開させたいことを考えると、Qiitaさんのサービスを利用することが運営負荷的に合理的だという考えもあります。
+
+そのため、アドベントカレンダー時期だけは、フューチャー技術ブログではなく、Qiitaさん側で記事が出ることになります。
+
+2015年からの歴代のカレンダーは、技術ブログの[アドベントカレンダー](/specials/advent-calendar/)のページにまとめています。
+
+## さいごに
+
+年末の締めに1本書く人、技術ブログには寄稿できなかったけれどアドベントカレンダーなら書ける人など、それぞれのモチベーションで参加しています。個人的には毎年いちばん楽しみにしている企画の1つです。
+
+12月1日の初日は私が担当しますので、ぜひカレンダーを購読して追いかけてみてください！
