@@ -41,7 +41,7 @@ TIG真野です。
 
 ## 2026年のカレンダー
 
-執筆時点（11月30日）の登録状況です。
+12月1日時点の登録状況です。
 
 {% link_preview https://qiita.com/advent-calendar/2026/future %}
 
@@ -50,28 +50,28 @@ TIG真野です。
 - 12/3 [fireowl11](https://qiita.com/fireowl11): 初心にかえってscaffold
 - 12/4 [yakasak](https://qiita.com/yakasak): 「合意形成ガイドライン」の舞台裏　「綱引き」と「玉入れ」
 - 12/5 [柴田健太](https://qiita.com/statatasan): ついに業務で使えそうなGemini Enterpriseのワークフロー機能
-- 12/6 [yossyi0323](https://qiita.com/yossyi0323): 小ネタかもですが何か書きます
+- 12/6 [yossyi0323](https://qiita.com/yossyi0323): AIも動きやすくなる！dotfilesの育て方
 - 12/7 [棚井龍之介](https://qiita.com/tanai3_r): 準備中
 - 12/8 [Ran350](https://qiita.com/Ran350): Even G2スマートグラスで、外出先から自宅のClaude Codeと会話する
 - 12/9 [oda251](https://qiita.com/oda251): skillsを含むdotfilesについて書こうと思います
 - 12/10 [市川燿](https://qiita.com/hichika): 何か書きます
-- 12/11 空き
+- 12/11 [m_green14](https://qiita.com/m_green14): 小ネタで AI開発環境整備系
 - 12/12 空き
-- 12/13 空き
+- 12/13 [辻大志郎](https://qiita.com/tutuz): 要件定義の何か
 - 12/14 [林知範](https://qiita.com/pHaya72): 何か書きます
-- 12/15 空き
+- 12/15 [片岡久人](https://qiita.com/okacham): 何か書きます！
 - 12/16 空き
 - 12/17 空き
 - 12/18 空き
-- 12/19 空き
+- 12/19 [soharaki](https://qiita.com/soharaki): なんか書きます
 - 12/20 [utibori-jp](https://qiita.com/utibori-jp): 基盤系のことを書こうと思ってます
 - 12/21 [高嶋ありさ](https://qiita.com/mamemame1224): なにか書きます
 - 12/22 [yy_at_here](https://qiita.com/yy_at_here): 何か書きます
 - 12/23 [武田大輝](https://qiita.com/rhumie): 何か書く
 - 12/24 [澁川喜規](https://qiita.com/shibukawa): LLM推論エンジン作る
-- 12/25 [王紹宇](https://qiita.com/wsysuper): メリー・クリスマスで入れる
+- 12/25 [王紹宇](https://qiita.com/wsysuper): 「一緒にやりませんか？」と書いて 5 年、来てくれたのは AI でした
 
-25日のうち13日が埋まっています。性能テストや監視、scaffold、Gemini Enterpriseのワークフロー機能、LLM推論エンジンの自作など、すでにテーマを宣言している人もいます。一方で「何か書きます」の人も多く、何が出てくるかは当日のお楽しみです。
+25日のうち17日が埋まっています。性能テストや監視、scaffold、Gemini Enterpriseのワークフロー機能、LLM推論エンジンの自作など、すでにテーマを宣言している人もいます。一方で「何か書きます」の人も多く、何が出てくるかは当日のお楽しみです。
 
 ## なぜ "Qiita" さんのアドベントカレンダーなのか？
 
