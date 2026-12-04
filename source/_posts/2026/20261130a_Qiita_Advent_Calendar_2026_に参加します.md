@@ -41,19 +41,19 @@ TIG真野です。
 
 ## 2026年のカレンダー
 
-12月3日時点の登録状況です。
+12月4日時点の登録状況です。
 
 {% link_preview https://qiita.com/advent-calendar/2026/future %}
 
 - 12/1 [真野隼記](https://qiita.com/ma91n): [文章の情報密度は上げるより平らにするといい感じにギュッとなる](https://qiita.com/ma91n/items/221934646b9c2432fa7a)
 - 12/2 [伊藤太斉](https://qiita.com/kaedemalu): [AIの利活用と自己学習](https://qiita.com/kaedemalu/items/6ddd368b712c5c4dcd3e)
 - 12/3 [fireowl11](https://qiita.com/fireowl11): [初心にかえってscaffold ― AI全盛の今、公式テンプレートは何を勧めてくるのか](https://qiita.com/fireowl11/items/4dfd5f98f0889e4a6feb)
-- 12/4 [yakasak](https://qiita.com/yakasak): 「合意形成ガイドライン」の舞台裏　「綱引き」と「玉入れ」
+- 12/4 [yakasak](https://qiita.com/yakasak): [「合意形成ガイドライン」作成の舞台裏～「綱引き」と「玉入れ」～](https://qiita.com/yakasak/items/169d2edc941400061351)
 - 12/5 [柴田健太](https://qiita.com/statatasan): ついに業務で使えそうなGemini Enterpriseのワークフロー機能
 - 12/6 [yossyi0323](https://qiita.com/yossyi0323): AIも動きやすくなる！dotfilesの育て方
 - 12/7 [棚井龍之介](https://qiita.com/tanai3_r): 準備中
 - 12/8 [Ran350](https://qiita.com/Ran350): Even G2スマートグラスで、外出先から自宅のClaude Codeと会話する
-- 12/9 [oda251](https://qiita.com/oda251): skillsを含むdotfilesについて書こうと思います
+- 12/9 [oda251](https://qiita.com/oda251): 無料でAIを使い倒すための環境
 - 12/10 [市川燿](https://qiita.com/hichika): 何か書きます。
 - 12/11 [m_green14](https://qiita.com/m_green14): 小ネタで AI開発環境整備系
 - 12/12 空き
