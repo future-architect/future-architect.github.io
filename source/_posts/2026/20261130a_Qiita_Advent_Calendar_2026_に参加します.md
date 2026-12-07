@@ -41,7 +41,7 @@ TIG真野です。
 
 ## 2026年のカレンダー
 
-12月4日時点の登録状況です。
+12月7日時点の登録状況です。
 
 {% link_preview https://qiita.com/advent-calendar/2026/future %}
 
@@ -49,16 +49,16 @@ TIG真野です。
 - 12/2 [伊藤太斉](https://qiita.com/kaedemalu): [AIの利活用と自己学習](https://qiita.com/kaedemalu/items/6ddd368b712c5c4dcd3e)
 - 12/3 [fireowl11](https://qiita.com/fireowl11): [初心にかえってscaffold ― AI全盛の今、公式テンプレートは何を勧めてくるのか](https://qiita.com/fireowl11/items/4dfd5f98f0889e4a6feb)
 - 12/4 [yakasak](https://qiita.com/yakasak): [「合意形成ガイドライン」作成の舞台裏～「綱引き」と「玉入れ」～](https://qiita.com/yakasak/items/169d2edc941400061351)
-- 12/5 [柴田健太](https://qiita.com/statatasan): ついに業務で使えそうなGemini Enterpriseのワークフロー機能
-- 12/6 [yossyi0323](https://qiita.com/yossyi0323): AIも動きやすくなる！dotfilesの育て方
-- 12/7 [棚井龍之介](https://qiita.com/tanai3_r): 準備中
+- 12/5 [柴田健太](https://qiita.com/statatasan): [Gemini Enterprise のワークフローで業務フローを作成](https://qiita.com/statatasan/items/bce008b51d2ba7f760d1)
+- 12/6 [yossyi0323](https://qiita.com/yossyi0323): [AIも動きやすくなる！dotfilesの育て方](https://qiita.com/yossyi0323/items/a7fe9167aea8080dc661)
+- 12/7 [棚井龍之介](https://qiita.com/tanai3_r): [AIが提案するインフラ構成の妥当性を判断するために、資格試験で学び続ける](https://qiita.com/tanai3_r/items/a4284bea013a3d2206d9)
 - 12/8 [Ran350](https://qiita.com/Ran350): Even G2スマートグラスで、外出先から自宅のClaude Codeと会話する
 - 12/9 [oda251](https://qiita.com/oda251): 無料でAIを使い倒すための環境
 - 12/10 [市川燿](https://qiita.com/hichika): 何か書きます。
 - 12/11 [m_green14](https://qiita.com/m_green14): 小ネタで AI開発環境整備系
-- 12/12 空き
+- 12/12 [Linus_MK](https://qiita.com/Linus_MK): 考え中です
 - 12/13 [辻大志郎](https://qiita.com/tutuz): 要件定義の何か
-- 12/14 [林知範](https://qiita.com/pHaya72): 何か書きます
+- 12/14 [林知範](https://qiita.com/pHaya72): クラウド入門者向け Part2
 - 12/15 [片岡久人](https://qiita.com/okacham): 何か書きます！
 - 12/16 [tknr_kmi](https://qiita.com/tknr_kmi): 何か書きます
 - 12/17 [Tatsuya1105](https://qiita.com/Tatsuya1105): Azure障害通知系を書きます
