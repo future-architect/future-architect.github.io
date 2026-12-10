@@ -1,3 +1,4 @@
+const path = require('path');
 const fetch = require('node-fetch');
 const cheerio = require('cheerio');
 
@@ -43,40 +44,55 @@ async function getOgpData(url) {
   }
 }
 
+const PARTIAL = path.join(hexo.theme_dir, 'layout', '_partial', 'link-preview.ejs');
+
+// URL -> OGP。hexo server では生成のたびに取り直さない
+const cache = new Map();
+// テンプレートから引くぶん。helper は同期なので取り終えた値を持つ
+const resolved = new Map();
+
+function ogpOf(url) {
+  if (!cache.has(url)) cache.set(url, getOgpData(url));
+  return cache.get(url);
+}
+
+// 結果が null のときは呼び出し側が自前の題で描く
+async function previewData(url) {
+  const data = await ogpOf(url);
+  if (!data || !data.title) return null;
+  return {
+    url,
+    title: data.title,
+    description: data.description || '',
+    image: data.image || null,
+    siteName: data.siteName || new URL(url).hostname,
+    favicon: data.favicon || null,
+  };
+}
+
 hexo.extend.tag.register(
   'link_preview',
   async function (args) {
     const url = args[0];
     if (!url) return '';
 
-    const data = await getOgpData(url);
-
-    if (!data || !data.title) {
+    const data = await previewData(url);
+    if (!data) {
       return `<a href="${url}" target="_blank" rel="noopener noreferrer">${url}</a>`;
     }
-
-    // 出力時に必ず空文字をフォールバックにする
-    const title = data.title || '';
-    const description = data.description || '';
-    const image = data.image;
-    const siteName = data.siteName || new URL(url).hostname;
-    const favicon = data.favicon;
-
-    return `
-    <div class="link-preview-card">
-      <a href="${url}" target="_blank" rel="noopener noreferrer" class="link-preview-card-anchor">
-        <div class="link-preview-card-main">
-          <div class="link-preview-card-title">${title}</div>
-          <div class="link-preview-card-description">${description}</div>
-          <div class="link-preview-card-meta">
-            ${favicon ? `<img src="${favicon}" class="link-preview-card-favicon" alt="favicon">` : ''}
-            <span>${siteName}</span>
-          </div>
-        </div>
-        ${image ? `<div class="link-preview-card-image" style="background-image: url('${image}')"></div>` : ''}
-      </a>
-    </div>
-  `;
+    return hexo.render.render({ path: PARTIAL }, data);
   },
   { async: true },
 );
+
+// EJS の helper は同期なので、テンプレートが引く URL は生成の前に取っておく。
+// いまはアドベントカレンダーの各年（/specials/advent-calendar/）
+hexo.extend.filter.register('before_generate', async function () {
+  const calendars = hexo.locals.get('data').advent_calendar || [];
+  const urls = calendars.flatMap((c) => [c.url, c.series2]).filter(Boolean);
+  await Promise.all(urls.map(async (url) => resolved.set(url, await previewData(url))));
+});
+
+hexo.extend.helper.register('link_preview_data', function (url) {
+  return resolved.get(url) || null;
+});
