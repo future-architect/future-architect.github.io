@@ -24,9 +24,29 @@
       <img class="specials-eyecatch" src="<%- url_for('/advent_calendar.jpg') %>" alt="" width="1200" height="630" fetchpriority="high">
       <p class="specials-text">フューチャーは2015年から毎年 Qiita Advent Calendar に参加しています。IT技術であること以外はフリーテーマで、毎年12月に社員がリレー形式で記事を公開しています。参加記事は原則として Qiita 側に投稿しています。</p>
 
-      <%- partial('_partial/section-heading', {id: 'calendars', text: '歴代のアドベントカレンダー'}) %>
       <%
         const calendars = site.data.advent_calendar || [];
+        // 開催中の年だけ、歴代の表より先にカードで出す。表の1行では今年の入口が埋もれる。
+        // 年の判定はホームの特集パネルと同じで、yml に1年足す作業がスイッチになる
+        const current = calendars[0] && Number(calendars[0].year) === new Date().getFullYear() ? calendars[0] : null;
+        const currentId = current ? 'current' : null;
+        const currentHeading = current ? current.year + '年のカレンダー' : null;
+      %>
+      <% if (current) { %>
+      <%- partial('_partial/section-heading', {id: currentId, text: currentHeading}) %>
+      <%# OGP が取れなかったときも同じカードで出す。名前は Qiita の題と同じ形 %>
+      <%- partial('_partial/link-preview', link_preview_data(current.url) || {
+            url: current.url,
+            title: current.name + ' Advent Calendar ' + current.year,
+            description: '',
+            image: null,
+            siteName: 'Qiita',
+            favicon: null,
+          }) %>
+      <% } %>
+
+      <%- partial('_partial/section-heading', {id: 'calendars', text: '歴代のアドベントカレンダー'}) %>
+      <%
         // 記事ID -> 記事。yml の posts を引くため
         const byId = {};
         site.posts.forEach(function(p){
@@ -113,10 +133,11 @@
     </main>
     <aside class="col-md-3 blog-sidebar" aria-label="サイドバー">
       <%- partial('_partial/sidebar', {specialsToc: [
+        currentId && {id: currentId, text: currentHeading},
         {id: 'calendars', text: '歴代のアドベントカレンダー'},
         {id: 'revival', text: 'ブログで読めるアドベントカレンダー記事'},
         {id: 'relatedtags', text: '関連タグ'},
-      ]}) %>
+      ].filter(Boolean)}) %>
     </aside>
   </div>
 </div>
