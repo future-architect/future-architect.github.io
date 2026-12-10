@@ -41,7 +41,7 @@ TIG真野です。
 
 ## 2026年のカレンダー
 
-12月9日時点の登録状況です。
+12月10日時点の登録状況です。
 
 {% link_preview https://qiita.com/advent-calendar/2026/future %}
 
@@ -54,7 +54,7 @@ TIG真野です。
 - 12/7 [棚井龍之介](https://qiita.com/tanai3_r): [AIが提案するインフラ構成の妥当性を判断するために、資格試験で学び続ける](https://qiita.com/tanai3_r/items/a4284bea013a3d2206d9)
 - 12/8 [Ran350](https://qiita.com/Ran350): [Even G2スマートグラスで外出先から自宅のClaude Codeと会話する](https://qiita.com/Ran350/items/a4631277121593b8d3ea)
 - 12/9 [oda251](https://qiita.com/oda251): [「ミリしら技術構成」ゲームで、自分の技術レベルを丸裸にしよう！](https://qiita.com/oda251/items/b61bb41a676d4afb7df7)
-- 12/10 [市川燿](https://qiita.com/hichika): Claude Code に聞いた設定を試したら、想定と違った話（権限・MCP・管理設定）
+- 12/10 [市川燿](https://qiita.com/hichika): [Claude Code に聞いた設定を試したら、想定と違った話（権限・MCP・管理設定）](https://qiita.com/hichika/items/929c7e1068aa40de90db)
 - 12/11 [m_green14](https://qiita.com/m_green14): 小ネタで AI開発環境整備系
 - 12/12 [Linus_MK](https://qiita.com/Linus_MK): 考え中です
 - 12/13 [辻大志郎](https://qiita.com/tutuz): 要件定義の何か
