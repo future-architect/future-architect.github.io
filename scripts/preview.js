@@ -86,13 +86,11 @@ hexo.extend.tag.register(
 );
 
 // EJS の helper は同期なので、テンプレートが引く URL は生成の前に取っておく。
-// いまは開催中のアドベントカレンダーだけ（/specials/advent-calendar/）
+// いまはアドベントカレンダーの各年（/specials/advent-calendar/）
 hexo.extend.filter.register('before_generate', async function () {
   const calendars = hexo.locals.get('data').advent_calendar || [];
-  const current = calendars[0];
-  if (current && Number(current.year) === new Date().getFullYear()) {
-    resolved.set(current.url, await previewData(current.url));
-  }
+  const urls = calendars.flatMap((c) => [c.url, c.series2]).filter(Boolean);
+  await Promise.all(urls.map(async (url) => resolved.set(url, await previewData(url))));
 });
 
 hexo.extend.helper.register('link_preview_data', function (url) {
