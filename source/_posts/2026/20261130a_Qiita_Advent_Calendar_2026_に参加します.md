@@ -58,7 +58,7 @@ TIG真野です。
 - 12/11 [m_green14](https://qiita.com/m_green14): 小ネタで AI開発環境整備系
 - 12/12 [Linus_MK](https://qiita.com/Linus_MK): 考え中です
 - 12/13 [辻大志郎](https://qiita.com/tutuz): 要件定義の何か
-- 12/14 [林知範](https://qiita.com/pHaya72): クラウド入門者向け Part2
+- 12/14 [林知範](https://qiita.com/pHaya72): [クラウド入門 - 知っておくと良い心構え - Part2 -](/articles/20261214a/)
 - 12/15 [片岡久人](https://qiita.com/okacham): 何か書きます！
 - 12/16 [tknr_kmi](https://qiita.com/tknr_kmi): 何か書きます
 - 12/17 [Tatsuya1105](https://qiita.com/Tatsuya1105): Azure障害通知系を書きます
