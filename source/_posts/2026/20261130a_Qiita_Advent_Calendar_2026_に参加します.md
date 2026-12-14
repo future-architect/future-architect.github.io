@@ -41,7 +41,7 @@ TIG真野です。
 
 ## 2026年のカレンダー
 
-12月10日時点の登録状況です。
+12月14日時点の登録状況です。
 
 {% link_preview https://qiita.com/advent-calendar/2026/future %}
 
@@ -55,15 +55,15 @@ TIG真野です。
 - 12/8 [Ran350](https://qiita.com/Ran350): [Even G2スマートグラスで外出先から自宅のClaude Codeと会話する](https://qiita.com/Ran350/items/a4631277121593b8d3ea)
 - 12/9 [oda251](https://qiita.com/oda251): [「ミリしら技術構成」ゲームで、自分の技術レベルを丸裸にしよう！](https://qiita.com/oda251/items/b61bb41a676d4afb7df7)
 - 12/10 [市川燿](https://qiita.com/hichika): [Claude Code に聞いた設定を試したら、想定と違った話（権限・MCP・管理設定）](https://qiita.com/hichika/items/929c7e1068aa40de90db)
-- 12/11 [m_green14](https://qiita.com/m_green14): 小ネタで AI開発環境整備系
+- 12/11 [m_green14](https://qiita.com/m_green14): [Plannotator Inbox を窓口にした個人の開発環境](https://qiita.com/m_green14/items/68406328b180f7ddcbcc)
 - 12/12 [Linus_MK](https://qiita.com/Linus_MK): 考え中です
-- 12/13 [辻大志郎](https://qiita.com/tutuz): 要件定義の何か
+- 12/13 [辻大志郎](https://qiita.com/tutuz): [プロジェクトの進め方にはフレームがある話](https://qiita.com/tutuz/items/bb4c72913cfb2fe73f82)
 - 12/14 [林知範](https://qiita.com/pHaya72): [クラウド入門 - 知っておくと良い心構え - Part2 -](/articles/20261214a/)
 - 12/15 [片岡久人](https://qiita.com/okacham): 何か書きます！
 - 12/16 [tknr_kmi](https://qiita.com/tknr_kmi): 何か書きます
 - 12/17 [Tatsuya1105](https://qiita.com/Tatsuya1105): Azure障害通知系を書きます
 - 12/18 [yut0n](https://qiita.com/yut0n): nanika
-- 12/19 [soharaki](https://qiita.com/soharaki): なんか書きます
+- 12/19 [soharaki](https://qiita.com/soharaki): Agent Reliability Engineeringの書評書きます
 - 12/20 [utibori-jp](https://qiita.com/utibori-jp): 基盤系のことを書こうと思ってます
 - 12/21 [高嶋ありさ](https://qiita.com/mamemame1224): なにか書きます
 - 12/22 [yy_at_here](https://qiita.com/yy_at_here): 何か書きます
