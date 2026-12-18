@@ -41,7 +41,7 @@ TIG真野です。
 
 ## 2026年のカレンダー
 
-12月16日時点の登録状況です。
+12月18日時点の登録状況です。
 
 {% link_preview https://qiita.com/advent-calendar/2026/future %}
 
@@ -60,9 +60,9 @@ TIG真野です。
 - 12/13 [辻大志郎](https://qiita.com/tutuz): [プロジェクトの進め方にはフレームがある話](https://qiita.com/tutuz/items/bb4c72913cfb2fe73f82)
 - 12/14 [林知範](https://qiita.com/pHaya72): [クラウド入門 - 知っておくと良い心構え - Part2 -](/articles/20261214a/)
 - 12/15 [片岡久人](https://qiita.com/okacham): [dbt のリリース制御にフィーチャーフラグ方式を導入してみた](https://qiita.com/okacham/items/2b8d5642f4e213784bf8)
-- 12/16 [tknr_kmi](https://qiita.com/tknr_kmi): 何か書きます
-- 12/17 [Tatsuya1105](https://qiita.com/Tatsuya1105): Azure障害通知系を書きます
-- 12/18 [yut0n](https://qiita.com/yut0n): nanika
+- 12/16 [tknr_kmi](https://qiita.com/tknr_kmi): [その要件定義、本当に終わってますか？](https://qiita.com/tknr_kmi/items/c2a0ac6b075e436466a8)
+- 12/17 [Tatsuya1105](https://qiita.com/Tatsuya1105): [【Azure】ログからカスタム通知を実装する](https://qiita.com/Tatsuya1105/items/02cf1cd55a982d3f7682)
+- 12/18 [yut0n](https://qiita.com/yut0n): [Java 25で変わるプログラミング初学者の学習体験 ～え！public static void main（略） って書かなくてもいいの！？～](https://qiita.com/yut0n/items/f648de64a99310427099)
 - 12/19 [soharaki](https://qiita.com/soharaki): Agent Reliability Engineeringの書評書きます
 - 12/20 [utibori-jp](https://qiita.com/utibori-jp): 基盤系のことを書こうと思ってます
 - 12/21 [高嶋ありさ](https://qiita.com/mamemame1224): なにか書きます
