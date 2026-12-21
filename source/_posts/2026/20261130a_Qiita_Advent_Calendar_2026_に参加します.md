@@ -41,7 +41,7 @@ TIG真野です。
 
 ## 2026年のカレンダー
 
-12月18日時点の登録状況です。
+12月21日時点の登録状況です。
 
 {% link_preview https://qiita.com/advent-calendar/2026/future %}
 
@@ -63,9 +63,9 @@ TIG真野です。
 - 12/16 [tknr_kmi](https://qiita.com/tknr_kmi): [その要件定義、本当に終わってますか？](https://qiita.com/tknr_kmi/items/c2a0ac6b075e436466a8)
 - 12/17 [Tatsuya1105](https://qiita.com/Tatsuya1105): [【Azure】ログからカスタム通知を実装する](https://qiita.com/Tatsuya1105/items/02cf1cd55a982d3f7682)
 - 12/18 [yut0n](https://qiita.com/yut0n): [Java 25で変わるプログラミング初学者の学習体験 ～え！public static void main（略） って書かなくてもいいの！？～](https://qiita.com/yut0n/items/f648de64a99310427099)
-- 12/19 [soharaki](https://qiita.com/soharaki): Agent Reliability Engineeringの書評書きます
-- 12/20 [utibori-jp](https://qiita.com/utibori-jp): 基盤系のことを書こうと思ってます
-- 12/21 [高嶋ありさ](https://qiita.com/mamemame1224): なにか書きます
+- 12/19 [soharaki](https://qiita.com/soharaki): [『Agentic Reliability Engineering』書評：運用の現場においてAIはどこまで信頼できるのか？](https://qiita.com/soharaki/items/734fc4363e6a3a49d712)
+- 12/20 [utibori-jp](https://qiita.com/utibori-jp): [VIVANT - 「乃木、何とかしろ」っていう前に、会社がガバナンスなんとかしろ](https://qiita.com/utibori-jp/items/8181209421a8e9547718)
+- 12/21 [高嶋ありさ](https://qiita.com/mamemame1224): [思うままに可視化できる！Grafana Pagesを触ってみる](https://qiita.com/mamemame1224/items/e0339a1bec89716fccc9)
 - 12/22 [yy_at_here](https://qiita.com/yy_at_here): 何か書きます
 - 12/23 [武田大輝](https://qiita.com/rhumie): 何か書く
 - 12/24 [澁川喜規](https://qiita.com/shibukawa): LLM推論エンジン作る
