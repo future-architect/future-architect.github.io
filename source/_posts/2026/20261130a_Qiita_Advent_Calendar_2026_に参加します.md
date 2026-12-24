@@ -41,7 +41,7 @@ TIG真野です。
 
 ## 2026年のカレンダー
 
-12月21日時点の登録状況です。
+12月24日時点の登録状況です。
 
 {% link_preview https://qiita.com/advent-calendar/2026/future %}
 
@@ -67,7 +67,7 @@ TIG真野です。
 - 12/20 [utibori-jp](https://qiita.com/utibori-jp): [VIVANT - 「乃木、何とかしろ」っていう前に、会社がガバナンスなんとかしろ](https://qiita.com/utibori-jp/items/8181209421a8e9547718)
 - 12/21 [高嶋ありさ](https://qiita.com/mamemame1224): [思うままに可視化できる！Grafana Pagesを触ってみる](https://qiita.com/mamemame1224/items/e0339a1bec89716fccc9)
 - 12/22 [yy_at_here](https://qiita.com/yy_at_here): 何か書きます
-- 12/23 [武田大輝](https://qiita.com/rhumie): 何か書く
+- 12/23 [武田大輝](https://qiita.com/rhumie): [Go のコードから CBOM を出力してみる](https://qiita.com/rhumie/items/f6485bdd62794d57b7ed)
 - 12/24 [澁川喜規](https://qiita.com/shibukawa): [あなたのパソコンは半分ぐらいしか性能を出していない(かもしれない)](/articles/20261224a/)
 - 12/25 [王紹宇](https://qiita.com/wsysuper): 「一緒にやりませんか？」と書いて 5 年、来てくれたのは AI でした
 
