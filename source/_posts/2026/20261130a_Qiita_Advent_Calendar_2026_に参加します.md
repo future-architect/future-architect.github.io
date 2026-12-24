@@ -68,7 +68,7 @@ TIG真野です。
 - 12/21 [高嶋ありさ](https://qiita.com/mamemame1224): [思うままに可視化できる！Grafana Pagesを触ってみる](https://qiita.com/mamemame1224/items/e0339a1bec89716fccc9)
 - 12/22 [yy_at_here](https://qiita.com/yy_at_here): 何か書きます
 - 12/23 [武田大輝](https://qiita.com/rhumie): 何か書く
-- 12/24 [澁川喜規](https://qiita.com/shibukawa): LLM推論エンジン作る
+- 12/24 [澁川喜規](https://qiita.com/shibukawa): [あなたのパソコンは半分ぐらいしか性能を出していない(かもしれない)](/articles/20261224a/)
 - 12/25 [王紹宇](https://qiita.com/wsysuper): 「一緒にやりませんか？」と書いて 5 年、来てくれたのは AI でした
 
 ## なぜ "Qiita" さんのアドベントカレンダーなのか？
